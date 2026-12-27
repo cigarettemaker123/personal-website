@@ -159,6 +159,13 @@ export const sections: Section[] = [
       {
         when: "2025",
         text: [
+          { style: "bold", text: "Teacher’s Assistant, " },
+          { text: "Western Oregon University, Monmouth, OR" },
+        ],
+      },
+      {
+        when: "2025",
+        text: [
           { style: "bold", text: "Art Preparator/Installer, " },
           { style: "italic", text: "The Space in Which to Place You, " },
           { text: "Group Exhibition, Silver Family Youth & Community Gallery, Portland Art Museum, Portland, OR" },
@@ -337,6 +344,13 @@ export const sections: Section[] = [
         ],
       },
       {
+        when: "2026",
+        text: [
+          { style: "bold", text: "Creative Arts Division Purchase Award, " },
+          { text: "Western Oregon University, Monmouth, OR" },
+        ],
+      },
+      {
         when: "2025",
         text: [
           { style: "bold", text: "Art Faculty Recognition Award, " },
@@ -352,10 +366,10 @@ export const sections: Section[] = [
         ],
       },
       {
-        when: "2026",
+        when: "2025",
         text: [
           { style: "bold", text: "Juror’s Best In Show Award, " },
-          { style: "italic", text: "58th Annual Juried Student Art & Design Exhibition, " },
+          { style: "italic", text: "57th Annual Juried Student Art & Design Exhibition, " },
           { text: "Cannon Gallery of Art, Western Oregon University, Monmouth, OR" },
         ],
       },
