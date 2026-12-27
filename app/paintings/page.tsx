@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Banner from "../components/banner";
 import Gallery from "../components/gallery";
 import {
@@ -23,6 +24,8 @@ const artworks = [
   seatedFigure,
   pizza,
 ];
+
+export const metadata: Metadata = { title: "Paintings | Natalie Puha" };
 
 export default function Paintings() {
   return (

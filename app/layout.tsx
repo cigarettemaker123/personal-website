@@ -35,6 +35,18 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col">
         <SiteNav fontClass={archivoNarrow.className} />
         {children}
+        <footer
+          className={`${archivoNarrow.className} px-6 py-5 text-center text-lg text-black`}
+          style={{ background: "var(--nav)" }}
+        >
+          contact:{" "}
+          <a
+            href="mailto:nataliepuha29@gmail.com"
+            className="font-bold underline hover:opacity-80"
+          >
+            nataliepuha29@gmail.com
+          </a>
+        </footer>
       </body>
     </html>
   );

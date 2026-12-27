@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Banner from "../components/banner";
 import Gallery from "../components/gallery";
 import {
@@ -27,6 +28,8 @@ const artworks = [
   seatedNude,
   yellowTrees,
 ];
+
+export const metadata: Metadata = { title: "Other stuff | Natalie Puha" };
 
 export default function OtherStuff() {
   return (

@@ -42,8 +42,13 @@ export default function SiteNav({ fontClass }: { fontClass: string }) {
 
           <li
             className="relative"
-            onMouseEnter={() => setOpen(true)}
-            onMouseLeave={() => setOpen(false)}
+            // Hover is for a mouse only. On touchscreens the arrow button toggles.
+            onPointerEnter={(e) => {
+              if (e.pointerType === "mouse") setOpen(true);
+            }}
+            onPointerLeave={(e) => {
+              if (e.pointerType === "mouse") setOpen(false);
+            }}
           >
             <div className="flex items-center gap-1">
               <Link href="/work" className={itemClass(inWork)}>
@@ -64,7 +69,7 @@ export default function SiteNav({ fontClass }: { fontClass: string }) {
 
             {open && (
               <ul
-                className="absolute right-0 top-full min-w-40 py-2 shadow-lg sm:left-0 sm:right-auto"
+                className="absolute left-0 top-full min-w-40 py-2 shadow-lg"
                 style={{ background: "var(--nav)" }}
               >
                 {workPages.map((p) => (
