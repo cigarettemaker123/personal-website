@@ -2,11 +2,8 @@ import type { Metadata } from "next";
 import Banner from "../components/banner";
 import Gallery from "../components/gallery";
 import {
-  bunica,
-  crepeMyrtle,
   crepeMyrtleGarden,
   eyesWithLegs,
-  fourSkulls,
   neuroticism,
   penFace,
   postalSkull,
@@ -16,11 +13,8 @@ import {
 } from "../artworks";
 
 const artworks = [
-  bunica,
-  crepeMyrtle,
   penFace,
   eyesWithLegs,
-  fourSkulls,
   stickerPortrait,
   postalSkull,
   neuroticism,

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Archivo_Narrow } from "next/font/google";
 import Banner from "../components/banner";
-import { sections } from "./data";
+import { sections, type Entry } from "./data";
 
 const archivoNarrow = Archivo_Narrow({
   subsets: ["latin"],
@@ -11,6 +11,20 @@ const archivoNarrow = Archivo_Narrow({
 export const metadata: Metadata = { title: "Experience | Natalie Puha" };
 
 const textClass = { bold: "font-bold", italic: "italic" };
+
+const lastYear = (when: string) => Number(when.match(/\d{4}/g)?.at(-1) ?? 0);
+
+// Newest first, with each date shown once. Longer spans like 2024-2026 come
+// before single years.
+function byYear(entries: Entry[]) {
+  const years = new Map<string, Entry[]>();
+  for (const e of entries) {
+    years.set(e.when, [...(years.get(e.when) ?? []), e]);
+  }
+  return [...years].sort(
+    ([a], [b]) => lastYear(b) - lastYear(a) || b.length - a.length,
+  );
+}
 
 export default function Experience() {
   return (
@@ -38,20 +52,30 @@ export default function Experience() {
             <h2 className="border-b-2 border-[var(--magenta)] pb-1 text-3xl font-bold">
               {s.heading}
             </h2>
-            <ul className="mt-6 flex flex-col gap-4 text-lg leading-snug">
-              {s.entries.map((e, i) => (
-                <li key={i} className="grid sm:grid-cols-[6rem_1fr] sm:gap-6">
-                  <span>{e.when}</span>
-                  <p>
-                    {e.text.map((t, j) => (
-                      <span key={j} className={t.style && textClass[t.style]}>
-                        {t.text}
-                      </span>
+            <div className="divide-y divide-black/25">
+              {byYear(s.entries).map(([when, entries]) => (
+                <div
+                  key={when}
+                  className="grid gap-2 py-6 sm:grid-cols-[6rem_1fr] sm:gap-6"
+                >
+                  <p className="text-xl font-bold leading-snug">{when}</p>
+                  <ul className="flex flex-col gap-4 text-lg leading-snug">
+                    {entries.map((e, i) => (
+                      <li key={i}>
+                        {e.text.map((t, j) => (
+                          <span
+                            key={j}
+                            className={t.style && textClass[t.style]}
+                          >
+                            {t.text}
+                          </span>
+                        ))}
+                      </li>
                     ))}
-                  </p>
-                </li>
+                  </ul>
+                </div>
               ))}
-            </ul>
+            </div>
           </section>
         ))}
       </div>

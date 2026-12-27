@@ -1,4 +1,4 @@
-// Wording, dates and order copied from the CV.
+// Wording and dates copied from the CV. The page sorts entries newest first.
 export type Text = { style?: "bold" | "italic"; text: string };
 export type Entry = { when: string; text: Text[] };
 export type Section = { id: string; heading: string; entries: Entry[] };

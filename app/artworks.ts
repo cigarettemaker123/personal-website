@@ -61,13 +61,6 @@ export const seatedFigure: Artwork = {
   alt: "Seated woman in a dark green dress with a red shape in her hair, against black and bright red",
 };
 
-export const bunica: Artwork = {
-  src: "/art/bunica.jpg",
-  width: 2400,
-  height: 1568,
-  alt: "Repeated linocut prints of a person in a headscarf in green and dark ink on fluorescent red",
-};
-
 export const penFace: Artwork = {
   src: "/art/pen-face.jpg",
   width: 1800,
@@ -80,13 +73,6 @@ export const postalSkull: Artwork = {
   width: 1815,
   height: 2400,
   alt: "Skull drawn in colored pencil and pen on a Priority Mail postal label",
-};
-
-export const crepeMyrtle: Artwork = {
-  src: "/art/crepe-myrtle.jpg",
-  width: 1549,
-  height: 2303,
-  alt: "Crepe myrtle flowers in neon pink and orange, made with price stickers and scribbled pen on a dark ground",
 };
 
 export const stickerPortrait: Artwork = {
@@ -108,13 +94,6 @@ export const eyesWithLegs: Artwork = {
   width: 1800,
   height: 2400,
   alt: "A cluster of eyes standing on two bare human legs against bright red",
-};
-
-export const fourSkulls: Artwork = {
-  src: "/art/four-skulls.jpg",
-  width: 2400,
-  height: 1800,
-  alt: "Sketchbook spread of four skulls in layered marker and pen",
 };
 
 export const couchDrawing: Artwork = {

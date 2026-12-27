@@ -15,8 +15,7 @@ export default function SiteNav({ fontClass }: { fontClass: string }) {
   const [open, setOpen] = useState(false);
 
   const isHome = pathname === "/";
-  const inWork =
-    pathname === "/work" || workPages.some((p) => pathname === p.href);
+  const inWork = workPages.some((p) => pathname === p.href);
 
   const itemClass = (active: boolean) =>
     `border-b-2 pb-1 transition-opacity hover:opacity-80 ${
@@ -35,14 +34,14 @@ export default function SiteNav({ fontClass }: { fontClass: string }) {
 
         <ul className="flex flex-wrap items-center gap-x-5 gap-y-2 text-base sm:gap-x-6">
           <li>
-            <Link href="/" className={itemClass(isHome)}>
+            <Link href="/" className={`block ${itemClass(isHome)}`}>
               home
             </Link>
           </li>
 
           <li
             className="relative"
-            // Hover is for a mouse only. On touchscreens the arrow button toggles.
+            // Hover is for a mouse only. On touchscreens, tapping toggles the menu.
             onPointerEnter={(e) => {
               if (e.pointerType === "mouse") setOpen(true);
             }}
@@ -50,22 +49,25 @@ export default function SiteNav({ fontClass }: { fontClass: string }) {
               if (e.pointerType === "mouse") setOpen(false);
             }}
           >
-            <div className="flex items-center gap-1">
-              <Link href="/work" className={itemClass(inWork)}>
-                my work
-              </Link>
-              <button
-                type="button"
-                aria-label="Show my work pages"
-                aria-expanded={open}
-                onClick={() => setOpen((o) => !o)}
-                className="p-1"
+            <button
+              type="button"
+              aria-expanded={open}
+              onClick={(e) => {
+                const pointer = (e.nativeEvent as PointerEvent).pointerType;
+                setOpen((o) => pointer === "mouse" || !o);
+              }}
+              className={`flex cursor-pointer items-center gap-1 ${itemClass(inWork)}`}
+            >
+              my work
+              <svg
+                viewBox="0 0 24 24"
+                className="h-4 w-4"
+                fill="currentColor"
+                aria-hidden="true"
               >
-                <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor">
-                  <path d="M7 10l5 5 5-5z" />
-                </svg>
-              </button>
-            </div>
+                <path d="M7 10l5 5 5-5z" />
+              </svg>
+            </button>
 
             {open && (
               <ul
@@ -90,7 +92,7 @@ export default function SiteNav({ fontClass }: { fontClass: string }) {
           </li>
 
           <li>
-            <Link href="/about-me" className={itemClass(pathname === "/about-me")}>
+            <Link href="/about-me" className={`block ${itemClass(pathname === "/about-me")}`}>
               about me
             </Link>
           </li>
@@ -98,7 +100,7 @@ export default function SiteNav({ fontClass }: { fontClass: string }) {
           <li>
             <Link
               href="/experience"
-              className={itemClass(pathname === "/experience")}
+              className={`block ${itemClass(pathname === "/experience")}`}
             >
               experience
             </Link>

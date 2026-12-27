@@ -2,7 +2,6 @@ import type { MetadataRoute } from "next";
 
 const pages = [
   "",
-  "/work",
   "/paintings",
   "/drawings",
   "/other-stuff",
