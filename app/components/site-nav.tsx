@@ -6,9 +6,8 @@ import { usePathname } from "next/navigation";
 
 const workPages = [
   { href: "/paintings", label: "paintings!" },
-  // hidden until there is work to show:
-  // { href: "/drawings", label: "drawings!" },
-  // { href: "/other-stuff", label: "other stuff" },
+  { href: "/drawings", label: "drawings!" },
+  { href: "/other-stuff", label: "other stuff" },
 ];
 
 export default function SiteNav({ fontClass }: { fontClass: string }) {

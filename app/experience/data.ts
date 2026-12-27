@@ -15,13 +15,6 @@ export const sections: Section[] = [
           { text: "Western Oregon University, Monmouth, OR" },
         ],
       },
-      {
-        when: "Sept 2018 - June 2022",
-        text: [
-          { style: "bold", text: "High School Honors Diploma, " },
-          { text: "David Douglas High School, Portland, OR" },
-        ],
-      },
     ],
   },
   {
@@ -333,7 +326,7 @@ export const sections: Section[] = [
         text: [
           { style: "bold", text: "Juror’s First Place, " },
           { style: "italic", text: "58th Annual Juried Student Art & Design Exhibition, " },
-          { text: "Western Oregon University, Monmouth, OR" },
+          { text: "Cannon Gallery of Art, Western Oregon University, Monmouth, OR" },
         ],
       },
       {
@@ -355,7 +348,7 @@ export const sections: Section[] = [
         text: [
           { style: "bold", text: "Juror’s First Place, " },
           { style: "italic", text: "57th Annual Juried Student Art & Design Exhibition, " },
-          { text: "Western Oregon University, Monmouth, OR" },
+          { text: "Cannon Gallery of Art, Western Oregon University, Monmouth, OR" },
         ],
       },
       {
@@ -363,7 +356,7 @@ export const sections: Section[] = [
         text: [
           { style: "bold", text: "Juror’s Best In Show Award, " },
           { style: "italic", text: "58th Annual Juried Student Art & Design Exhibition, " },
-          { text: "Western Oregon University, Monmouth, OR" },
+          { text: "Cannon Gallery of Art, Western Oregon University, Monmouth, OR" },
         ],
       },
       {
@@ -383,8 +376,22 @@ export const sections: Section[] = [
       {
         when: "2022",
         text: [
-          { style: "bold", text: "Scholastic Art And Writing Award, " },
-          { text: "Dallas High School, Dallas, OR" },
+          { style: "bold", text: "Mount Hood Community College Regional High School Art Exhibit: Second Place in Technical Skill, " },
+          { text: "Visual Arts Gallery, Gresham, OR" },
+        ],
+      },
+      {
+        when: "2020",
+        text: [
+          { style: "bold", text: "Scholastic Art And Writing Award: Gold Key, " },
+          { text: "David Douglas High School, Portland, OR" },
+        ],
+      },
+      {
+        when: "2020",
+        text: [
+          { style: "bold", text: "Scholastic Art And Writing Award: Honorable Mention, " },
+          { text: "David Douglas High School, Portland, OR" },
         ],
       },
     ],
@@ -404,7 +411,7 @@ export const sections: Section[] = [
       {
         when: "2025",
         text: [
-          { text: "Solo Exhibition, " },
+          { text: "Group Exhibition, " },
           { style: "italic", text: "End of Beginnings, " },
           { text: "Werner University Center, Western Oregon University, Monmouth, OR" },
         ],
@@ -439,6 +446,14 @@ export const sections: Section[] = [
           { text: "Group Exhibition, " },
           { style: "italic", text: "57th Annual Juried Student Art & Design Exhibition, " },
           { text: "Cannon Gallery of Art, Western Oregon University, Monmouth, OR" },
+        ],
+      },
+      {
+        when: "2022",
+        text: [
+          { text: "Group Exhibition, " },
+          { style: "italic", text: "Mount Hood Community College Regional High School Art Exhibit, " },
+          { text: "Visual Arts Gallery, Gresham, OR" },
         ],
       },
     ],
