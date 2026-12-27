@@ -9,8 +9,9 @@ const archivoNarrow = Archivo_Narrow({
 
 const workPages = [
   { href: "/paintings", label: "paintings!" },
-  { href: "/drawings", label: "drawings!" },
-  { href: "/other-stuff", label: "other stuff" },
+  // hidden until there is work to show:
+  // { href: "/drawings", label: "drawings!" },
+  // { href: "/other-stuff", label: "other stuff" },
 ];
 
 export default function Work() {

@@ -6,8 +6,9 @@ import { usePathname } from "next/navigation";
 
 const workPages = [
   { href: "/paintings", label: "paintings!" },
-  { href: "/drawings", label: "drawings!" },
-  { href: "/other-stuff", label: "other stuff" },
+  // hidden until there is work to show:
+  // { href: "/drawings", label: "drawings!" },
+  // { href: "/other-stuff", label: "other stuff" },
 ];
 
 export default function SiteNav({ fontClass }: { fontClass: string }) {
@@ -33,7 +34,7 @@ export default function SiteNav({ fontClass }: { fontClass: string }) {
           Natalie Puha
         </Link>
 
-        <ul className="flex items-center gap-6 text-base">
+        <ul className="flex flex-wrap items-center gap-x-5 gap-y-2 text-base sm:gap-x-6">
           <li>
             <Link href="/" className={itemClass(isHome)}>
               home
@@ -82,6 +83,21 @@ export default function SiteNav({ fontClass }: { fontClass: string }) {
                 ))}
               </ul>
             )}
+          </li>
+
+          <li>
+            <Link href="/about-me" className={itemClass(pathname === "/about-me")}>
+              about me
+            </Link>
+          </li>
+
+          <li>
+            <Link
+              href="/experience"
+              className={itemClass(pathname === "/experience")}
+            >
+              experience
+            </Link>
           </li>
         </ul>
       </nav>
