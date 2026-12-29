@@ -9,8 +9,8 @@ import {
 
 const artworks = [
   graphiteSelfPortrait,
-  couchDrawing,
   graphiteResting,
+  couchDrawing,
 ];
 
 export const metadata: Metadata = { title: "Drawings | Natalie Puha" };

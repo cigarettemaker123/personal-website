@@ -14,14 +14,14 @@ import {
 } from "../artworks";
 
 const artworks = [
+  vultures,
+  seatedFigure,
+  threeFigures,
+  orangeSelfPortrait,
   redAndBlue,
   bagDetail,
-  vultures,
-  orangeSelfPortrait,
-  stillLife,
-  threeFigures,
   bluePortrait,
-  seatedFigure,
+  stillLife,
   pizza,
 ];
 

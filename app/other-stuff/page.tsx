@@ -13,13 +13,13 @@ import {
 } from "../artworks";
 
 const artworks = [
+  seatedNude,
   penFace,
+  postalSkull,
   eyesWithLegs,
   stickerPortrait,
-  postalSkull,
   neuroticism,
   crepeMyrtleGarden,
-  seatedNude,
   yellowTrees,
 ];
 
