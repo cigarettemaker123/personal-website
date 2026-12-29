@@ -18,7 +18,7 @@ const workPages = [
 // Positions are in pixels on a canvas this size, and scale with the screen.
 // Later pieces sit on top of earlier ones.
 const CANVAS_WIDTH = 1190;
-const CANVAS_HEIGHT = 7420;
+const CANVAS_HEIGHT = 6860;
 
 const collage: {
   art: art.Artwork;
@@ -26,25 +26,25 @@ const collage: {
   y: number;
   width: number;
 }[] = [
-  { art: art.penFace, x: 129, y: 111, width: 436 },
-  { art: art.threeFigures, x: 86, y: 743, width: 674 },
-  { art: art.graphiteSelfPortrait, x: 624, y: 311, width: 458 },
-  { art: art.orangeSelfPortrait, x: 626, y: 1207, width: 422 },
-  { art: art.stillLife, x: 60, y: 1587, width: 645 },
-  { art: art.bluePortrait, x: 478, y: 1991, width: 626 },
-  { art: art.eyesWithLegs, x: 67, y: 2526, width: 503 },
-  { art: art.redAndBlue, x: 635, y: 2640, width: 529 },
-  { art: art.stickerPortrait, x: 318, y: 2944, width: 473 },
-  { art: art.vultures, x: 460, y: 3790, width: 680 },
-  { art: art.postalSkull, x: 60, y: 3620, width: 442 },
-  { art: art.seatedFigure, x: 90, y: 4270, width: 500 },
-  { art: art.couchDrawing, x: 565, y: 4390, width: 500 },
-  { art: art.pizza, x: 80, y: 4990, width: 520 },
-  { art: art.crepeMyrtleGarden, x: 70, y: 5700, width: 490 },
-  { art: art.neuroticism, x: 540, y: 5450, width: 610 },
-  { art: art.seatedNude, x: 620, y: 5950, width: 480 },
-  { art: art.graphiteResting, x: 90, y: 6390, width: 600 },
-  { art: art.yellowTrees, x: 640, y: 6670, width: 480 },
+  { art: art.vultures, x: 60, y: 111, width: 680 },
+  { art: art.graphiteSelfPortrait, x: 700, y: 240, width: 458 },
+  { art: art.seatedFigure, x: 80, y: 720, width: 500 },
+  { art: art.threeFigures, x: 490, y: 1010, width: 674 },
+  { art: art.orangeSelfPortrait, x: 90, y: 1440, width: 422 },
+  { art: art.redAndBlue, x: 625, y: 1830, width: 529 },
+  { art: art.bluePortrait, x: 50, y: 2050, width: 626 },
+  { art: art.graphiteResting, x: 60, y: 2590, width: 600 },
+  { art: art.couchDrawing, x: 610, y: 2960, width: 500 },
+  { art: art.seatedNude, x: 90, y: 3080, width: 480 },
+  { art: art.stillLife, x: 520, y: 3720, width: 645 },
+  { art: art.penFace, x: 70, y: 3800, width: 436 },
+  { art: art.postalSkull, x: 640, y: 4290, width: 442 },
+  { art: art.eyesWithLegs, x: 100, y: 4440, width: 503 },
+  { art: art.stickerPortrait, x: 640, y: 4930, width: 473 },
+  { art: art.pizza, x: 60, y: 5170, width: 520 },
+  { art: art.neuroticism, x: 530, y: 5600, width: 610 },
+  { art: art.crepeMyrtleGarden, x: 90, y: 5960, width: 490 },
+  { art: art.yellowTrees, x: 640, y: 6110, width: 480 },
 ];
 
 const percent = (n: number, total: number) => `${(n / total) * 100}%`;
