@@ -15,11 +15,11 @@ import {
 
 const artworks = [
   vultures,
-  seatedFigure,
-  threeFigures,
-  orangeSelfPortrait,
   redAndBlue,
+  threeFigures,
+  seatedFigure,
   bagDetail,
+  orangeSelfPortrait,
   bluePortrait,
   stillLife,
   pizza,
