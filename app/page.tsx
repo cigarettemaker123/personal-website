@@ -14,6 +14,7 @@ const workPages = [
   { href: "/drawings", label: "drawings!" },
   { href: "/mixed-media", label: "mixed media" },
   { href: "/works-in-progress", label: "works in progress" },
+  { href: "/sketchbook", label: "sketchbook" },
 ];
 
 // Positions are in pixels on a canvas this size, and scale with the screen.

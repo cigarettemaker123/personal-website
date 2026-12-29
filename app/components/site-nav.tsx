@@ -9,6 +9,7 @@ const workPages = [
   { href: "/drawings", label: "drawings!" },
   { href: "/mixed-media", label: "mixed media" },
   { href: "/works-in-progress", label: "works in progress" },
+  { href: "/sketchbook", label: "sketchbook" },
 ];
 
 export default function SiteNav({ fontClass }: { fontClass: string }) {

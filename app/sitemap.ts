@@ -6,6 +6,7 @@ const pages = [
   "/drawings",
   "/mixed-media",
   "/works-in-progress",
+  "/sketchbook",
   "/about-me",
   "/experience",
 ];
