@@ -1,9 +1,15 @@
 import type { Metadata } from "next";
 import Banner from "../components/banner";
 import Gallery from "../components/gallery";
-import { wipCouch, wipRedLandscape, wipTreeCollage } from "../artworks";
+import {
+  wipCouch,
+  wipRedLandscape,
+  wipStrawPortrait,
+  wipTreeCollage,
+} from "../artworks";
 
 const artworks = [
+  wipStrawPortrait,
   wipCouch,
   wipRedLandscape,
   wipTreeCollage,
