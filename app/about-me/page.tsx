@@ -26,7 +26,8 @@ export default function AboutMe() {
             preload
           />
           <figcaption className="text-base">
-            Installing drawings and watercolor paintings by James Kirk
+            Installing drawings and watercolor paintings by James Kirk, Cannon
+            Gallery of Art, 2024
           </figcaption>
         </figure>
         <section className="flex flex-col gap-5">
