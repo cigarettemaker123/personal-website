@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Natalie Puha",
-  description: "Paintings, drawings and other stuff by Natalie Puha",
+  description: "Paintings, drawings and mixed media by Natalie Puha",
   verification: {
     google: "fxiXsBGZWVpslKUrlz8Rk2WSTb4D5QxXgJtECp1Y5E8",
   },

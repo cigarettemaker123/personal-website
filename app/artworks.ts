@@ -144,3 +144,24 @@ export const yellowTrees: Artwork = {
   height: 2400,
   alt: "Path beside tall trees with bright yellow leaves, made from layered dot, ring and price stickers with marker and pen",
 };
+
+export const wipCouch: Artwork = {
+  src: "/art/wip-couch.jpg",
+  width: 768,
+  height: 1024,
+  alt: "Work in progress: a person in glasses, a gray T-shirt and blue pants sits on a teal couch while a figure made of neon pink, orange and green stickers leans on their shoulder",
+};
+
+export const wipRedLandscape: Artwork = {
+  src: "/art/wip-red-landscape.jpg",
+  width: 768,
+  height: 1024,
+  alt: "Work in progress: a red landscape of bare trees built from torn paper, paint and magazine clippings, propped up on a floor covered in collage scraps",
+};
+
+export const wipTreeCollage: Artwork = {
+  src: "/art/wip-tree-collage.jpg",
+  width: 1024,
+  height: 768,
+  alt: "Work in progress: a collage of trees made from magazine clippings, fish, shells and neon stickers, above tall cut-paper grass and a blue and pink painted sky",
+};

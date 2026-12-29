@@ -7,7 +7,8 @@ import { usePathname } from "next/navigation";
 const workPages = [
   { href: "/paintings", label: "paintings!" },
   { href: "/drawings", label: "drawings!" },
-  { href: "/other-stuff", label: "other stuff" },
+  { href: "/mixed-media", label: "mixed media" },
+  { href: "/works-in-progress", label: "works in progress" },
 ];
 
 export default function SiteNav({ fontClass }: { fontClass: string }) {

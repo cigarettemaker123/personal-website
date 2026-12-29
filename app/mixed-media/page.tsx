@@ -23,12 +23,12 @@ const artworks = [
   yellowTrees,
 ];
 
-export const metadata: Metadata = { title: "Other stuff | Natalie Puha" };
+export const metadata: Metadata = { title: "Mixed media | Natalie Puha" };
 
-export default function OtherStuff() {
+export default function MixedMedia() {
   return (
     <main className="flex w-full flex-1 flex-col">
-      <Banner title="other stuff" />
+      <Banner title="mixed media" />
       <Gallery artworks={artworks} />
     </main>
   );

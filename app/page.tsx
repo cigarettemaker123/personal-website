@@ -12,7 +12,8 @@ const archivoNarrow = Archivo_Narrow({
 const workPages = [
   { href: "/paintings", label: "paintings!" },
   { href: "/drawings", label: "drawings!" },
-  { href: "/other-stuff", label: "other stuff" },
+  { href: "/mixed-media", label: "mixed media" },
+  { href: "/works-in-progress", label: "works in progress" },
 ];
 
 // Positions are in pixels on a canvas this size, and scale with the screen.
